@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modul Pembelajaran TKJ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">⚙️ Modul TKJ</div>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="modul.html" class="active">Modul</a>
+  </nav>
+</header>
+
+<main class="modul-grid">
+  <div class="card" onclick="openModul(1)">
+    <h3>Modul 1<br>Jaringan Dasar</h3>
+    <p>Pelajari topologi dan konsep dasar jaringan.</p>
+  </div>
+  <div class="card" onclick="openModul(2)">
+    <h3>Modul 2<br>Linux Server</h3>
+    <p>Dasar administrasi server dan perintah Linux.</p>
+  </div>
+  <div class="card" onclick="openModul(3)">
+    <h3>Modul 3<br>Keamanan Jaringan</h3>
+    <p>Firewall, enkripsi, dan proteksi jaringan.</p>
+  </div>
+  <div class="card" onclick="openModul(4)">
+    <h3>Modul 4<br>Routing & Switching</h3>
+    <p>Pahami router, switch, dan protokol routing.</p>
+  </div>
+</main>
+
+<div id="modulDetail" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModul()">&times;</span>
+    <h2 id="modulTitle"></h2>
+
+    <div id="materiContent"></div>
+
+    <div class="kuis-section">
+      <h3>Kuis Interaktif</h3>
+      <div id="kuisContent"></div>
+      <div id="hasilKuis"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
